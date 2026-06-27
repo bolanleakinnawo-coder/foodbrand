@@ -1,0 +1,528 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #fff;
+}
+
+/* ================= SEARCH BAR ================= */
+.search-bar {
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  background: #fff5f5;
+}
+
+.search-bar input {
+  width: 60%;
+  padding: 10px;
+  border: 2px solid rgb(214, 7, 7);
+  border-right: none;
+  outline: none;
+  border-radius: 20px 0 0 10px;
+}
+
+.search-bar button {
+  padding: 10px 15px;
+  border: none;
+  background: rgb(214, 7, 7);
+  color: white;
+  cursor: pointer;
+  border-radius: 0 10px 10px 0;
+}
+
+/* ================= NAV ================= */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 8%;
+  background: rgb(214, 7, 7);
+  color: white;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.food-logo img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid white;
+}
+
+.nav-left h2 span {
+  color: #ffe600;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+
+.order-btn {
+  background: #ffe600;
+  padding: 8px 14px;
+  border-radius: 20px;
+  color: black !important;
+  font-weight: 600;
+}
+
+.order-btn a {
+  text-decoration: none !important;
+}
+
+/* ================= HAMBURGER ================= */
+.hamburger {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: rgb(214, 7, 7);
+    flex-direction: column;
+    width: 200px;
+    padding: 20px;
+    display: none;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .search-bar input {
+    width: 80%;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.hero {
+  min-height: 80vh; /* FIX: not too tall anymore */
+  padding: 60px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  background: url("https://images.pexels.com/photos/37648029/pexels-photo-37648029.jpeg")
+    center/cover no-repeat;
+
+  position: relative;
+  color: white;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.hero-content {
+  position: relative;
+  max-width: 800px;
+  z-index: 2;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.2rem); /* FIX: responsive text */
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+  font-weight: 300;
+  margin-bottom: 25px;
+  opacity: 0.9;
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 12px 22px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.primary {
+  background: #ff3d2e;
+  color: white;
+}
+
+.primary:hover {
+  background: #e63224;
+}
+
+.secondary {
+  border: 2px solid white;
+  color: white;
+}
+
+.secondary:hover {
+  background: white;
+  color: black;
+}
+
+/* MOBILE TWEAK */
+@media (max-width: 600px) {
+  .hero {
+    min-height: 70vh;
+  }
+
+  .buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn {
+    width: 80%;
+    text-align: center;
+  }
+}
+
+.special-meals {
+  padding: 70px 20px;
+  background: #fafafa;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.header h2 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.header p {
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.view-btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #ff3d2e;
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.view-btn:hover {
+  background: #e63224;
+}
+
+.meal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.meal-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.meal-card:hover {
+  transform: translateY(-5px);
+}
+
+.meal-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.meal-card h3 {
+  margin: 12px 0 5px;
+}
+
+.price {
+  color: #ff3d2e;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.meal-card button {
+  margin-bottom: 15px;
+  padding: 10px 15px;
+  border: none;
+  background: #111;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.meal-card button:hover {
+  background: #ff3d2e;
+}
+
+.view-all-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #ff3d2e, #ff7a59);
+  color: white;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 6px 15px rgba(255, 61, 46, 0.3);
+  transition: 0.3s ease;
+  justify-content: center;
+  align-items: center;
+}
+
+.view-all-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(255, 61, 46, 0.4);
+}
+
+.menu-section {
+  padding: 70px 20px;
+  background: #f9eded;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.menu-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.menu-header h2 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.menu-header p {
+  color: #666;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.menu-card {
+  background: #fafafa;
+  border-radius: 15px;
+  overflow: hidden;
+  text-align: center;
+  transition: 0.3s ease;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.menu-card h3 {
+  margin: 12px 0 5px;
+  font-size: 1.1rem;
+}
+
+.price {
+  color: #ff3d2e;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.menu-btn-wrapper {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.see-all-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #ff3d2e;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.see-all-btn:hover {
+  background: #e63224;
+  transform: translateY(-2px);
+}
+
+.why-us {
+  padding: 70px 20px;
+  background: #fafafa;
+  text-align: center;
+}
+
+.why-us h2 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.how-it-works h2 {
+  font-size: 2.2rem;
+}
+.why-us p {
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.why-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  transition: 0.3s;
+}
+
+.why-card:hover {
+  transform: translateY(-5px);
+}
+
+.how-it-works {
+  padding: 70px 20px;
+  background: #f9eded;
+  text-align: center;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.step {
+  background: #fafafa;
+  padding: 25px;
+  border-radius: 15px;
+  position: relative;
+}
+
+.step span {
+  display: inline-block;
+  background: #ff3d2e;
+  color: white;
+  width: 35px;
+  height: 35px;
+  line-height: 35px;
+  border-radius: 50%;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.reviews {
+  padding: 70px 20px;
+  background: #fafafa;
+  text-align: center;
+}
+
+.reviews h2 {
+  font-size: 2.2rem;
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.review {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.faq {
+  justify-content: center;
+  text-align: center;
+  padding: 70px 20px;
+  background: #f9eded;
+}
+
+.faq h2 {
+  font-size: 2.2rem;
+}
+
+.faq-item {
+  max-width: 700px;
+  margin: 15px auto;
+  background: #fafafa;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}

@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Food Vendor</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ================= SEARCH BAR ================= -->
+    <div class="search-bar">
+      <input type="text" placeholder="Search for meals, drinks, snacks..." />
+      <button><i class="fa fa-search"></i></button>
+    </div>
+
+    <!-- ================= NAV ================= -->
+    <nav>
+      <div class="nav-left">
+        <div class="food-logo">
+          <img
+            src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092"
+            alt="food"
+          />
+        </div>
+        <h2>Food<span>House</span></h2>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">Specials</a></li>
+        <li><a href="#">Reviews</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#" class="order-btn">Order Now</a></li>
+      </ul>
+
+      <div class="hamburger">
+        <i class="fa fa-bars"></i>
+      </div>
+    </nav>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="overlay"></div>
+
+      <div class="hero-content">
+        <h1>Fresh Food, Fast Delivery</h1>
+        <p>
+          Hot meals, freshly prepared and delivered straight to your door in
+          minutes.
+        </p>
+
+        <div class="buttons">
+          <a href="#menu" class="btn primary">View Menu</a>
+          <a href="#order" class="btn secondary">Order Now</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="special-meals" id="special">
+      <div class="container">
+        <div class="header">
+          <h2>Today’s Special Meals</h2>
+          <p>Freshly prepared meals available today only. Don’t miss out!</p>
+          <a href="#menu" class="view-btn">View Full Menu</a>
+        </div>
+
+        <div class="meal-grid">
+          <div class="meal-card">
+            <img
+              src="https://images.pexels.com/photos/37324427/pexels-photo-37324427.jpeg"
+            />
+            <h3>Small Chops Platter</h3>
+            <p class="price">₦3,500</p>
+            <button onclick="orderMeal('Small Chops Platter')">
+              Order Now
+            </button>
+          </div>
+
+          <div class="meal-card">
+            <img
+              src="https://images.pexels.com/photos/17952748/pexels-photo-17952748.jpeg"
+            />
+            <h3>Jollof Rice & Chicken</h3>
+            <p class="price">₦2,800</p>
+            <button onclick="orderMeal('Jollof Rice & Chicken')">
+              Order Now
+            </button>
+          </div>
+
+          <div class="meal-card">
+            <img
+              src="https://images.pexels.com/photos/7986359/pexels-photo-7986359.jpeg"
+            />
+            <h3>Fried Rice & Beef</h3>
+            <p class="price">₦3,000</p>
+            <button onclick="orderMeal('Fried Rice & Beef')">Order Now</button>
+          </div>
+
+          <div class="meal-card">
+            <img
+              src="https://images.pexels.com/photos/32535023/pexels-photo-32535023.jpeg"
+            />
+            <h3>Spaghetti Special</h3>
+            <p class="price">₦2,500</p>
+            <button onclick="orderMeal('Spaghetti Special')">Order Now</button>
+          </div>
+
+          <div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <div class="menu-header">
+          <h2>Our Menu</h2>
+          <p>Delicious meals prepared fresh daily for your satisfaction.</p>
+        </div>
+
+        <div class="menu-grid">
+          <div class="menu-card">
+            <img
+              src="https://images.pexels.com/photos/17952748/pexels-photo-17952748.jpeg"
+              alt="Small Chops"
+            />
+            <h3>Small Chops</h3>
+            <p class="price">₦3,500</p>
+          </div>
+
+          <div class="menu-card">
+            <img
+              src="https://images.pexels.com/photos/17952748/pexels-photo-17952748.jpeg"
+              alt="Jollof Rice"
+            />
+            <h3>Jollof Rice & Chicken</h3>
+            <p class="price">₦2,800</p>
+          </div>
+
+          <div class="menu-card">
+            <img
+              src="https://images.pexels.com/photos/17952748/pexels-photo-17952748.jpeg"
+              alt="Fried Rice"
+            />
+            <h3>Fried Rice & Beef</h3>
+            <p class="price">₦3,000</p>
+          </div>
+
+          <div class="menu-card">
+            <img
+              src="https://images.pexels.com/photos/17952748/pexels-photo-17952748.jpeg"
+              alt="Spaghetti"
+            />
+            <h3>Spaghetti Special</h3>
+            <p class="price">₦2,500</p>
+          </div>
+        </div>
+
+        <div class="menu-btn-wrapper">
+          <a href="#all-menu" class="see-all-btn">See All Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="why-us">
+      <div class="container">
+        <h2>Why Choose Us</h2>
+        <p>We don’t just sell food—we deliver satisfaction.</p>
+
+        <div class="why-grid">
+          <div class="why-card">
+            <h3>🔥 Fresh Meals</h3>
+            <p>Every meal is prepared fresh daily with quality ingredients.</p>
+          </div>
+
+          <div class="why-card">
+            <h3>🚚 Fast Delivery</h3>
+            <p>Hot meals delivered to your doorstep in record time.</p>
+          </div>
+
+          <div class="why-card">
+            <h3>💰 Affordable Price</h3>
+            <p>
+              Delicious meals that fit your budget without compromising quality.
+            </p>
+          </div>
+
+          <div class="why-card">
+            <h3>⭐ Trusted Service</h3>
+            <p>Hundreds of satisfied customers and repeat orders daily.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-it-works">
+      <div class="container">
+        <h2>How Ordering Works</h2>
+
+        <div class="steps">
+          <div class="step">
+            <span>1</span>
+            <h3>Select Order</h3>
+            <p>Click the order button on any meal you like.</p>
+          </div>
+
+          <div class="step">
+            <span>2</span>
+            <h3>View Available Foods</h3>
+            <p>Browse our full menu and add items to your cart.</p>
+          </div>
+
+          <div class="step">
+            <span>3</span>
+            <h3>Add to Cart</h3>
+            <p>Choose meals and manage your order easily.</p>
+          </div>
+
+          <div class="step">
+            <span>4</span>
+            <h3>Checkout</h3>
+            <p>Fill in your details and confirm your order.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews">
+      <div class="container">
+        <h2>Customer Reviews</h2>
+
+        <div class="review-grid">
+          <div class="review">
+            <p>"The food is always fresh and delivery is super fast!"</p>
+            <h4>- Amina K.</h4>
+          </div>
+
+          <div class="review">
+            <p>"Best jollof rice I’ve ever tasted. Highly recommended."</p>
+            <h4>- John D.</h4>
+          </div>
+
+          <div class="review">
+            <p>"Very affordable and tasty meals. I order almost daily."</p>
+            <h4>- Fatima S.</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq">
+      <div class="container">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-item">
+          <h3>How fast is delivery?</h3>
+          <p>We deliver within 30–60 minutes depending on your location.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Can I order in bulk?</h3>
+          <p>Yes, we accept bulk and event orders.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Do you accept WhatsApp orders?</h3>
+          <p>
+            Yes, you can order directly via WhatsApp or through the website.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <h3>Food Vendor</h3>
+        <p>Delicious meals delivered fresh to your doorstep.</p>
+
+        <p>&copy; 2026 Food Vendor. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
